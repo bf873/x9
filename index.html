@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Signal Layer</title>
+
+<style>
+:root{
+    --bg:#f7f7f7;
+    --ink:#0a0a0a;
+    --accent:#00ffd5;
+    --muted:#9a9a9a;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body{
+    background:var(--bg);
+    color:var(--ink);
+    overflow-x:hidden;
+}
+
+section{
+    padding:120px 8vw;
+    position:relative;
+}
+
+h1,h2,h3{
+    font-weight:600;
+    letter-spacing:-0.02em;
+}
+
+h1{
+    font-size:clamp(40px,7vw,120px);
+    line-height:1;
+}
+
+h2{
+    font-size:clamp(28px,4vw,56px);
+}
+
+p{
+    max-width:600px;
+    font-size:16px;
+    color:#333;
+    line-height:1.6;
+}
+
+.grid{
+    display:grid;
+    gap:40px;
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.hero .tag{
+    font-size:12px;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    color:var(--muted);
+    margin-bottom:20px;
+}
+
+.cta{
+    margin-top:40px;
+    display:flex;
+    gap:10px;
+}
+
+input{
+    padding:16px;
+    border:1px solid #ddd;
+    outline:none;
+    flex:1;
+}
+
+button{
+    padding:16px 24px;
+    background:var(--ink);
+    color:white;
+    border:none;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+button:hover{
+    background:var(--accent);
+    color:black;
+}
+
+.marquee{
+    overflow:hidden;
+    white-space:nowrap;
+    font-size:clamp(30px,5vw,80px);
+    opacity:0.1;
+}
+
+.marquee span{
+    display:inline-block;
+    padding-right:80px;
+    animation:scroll 20s linear infinite;
+}
+
+@keyframes scroll{
+    from{transform:translateX(0);}
+    to{transform:translateX(-100%);}
+}
+
+.card{
+    padding:30px;
+    border:1px solid #eaeaea;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    border-color:var(--ink);
+}
+
+.split{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+}
+
+@media(max-width:900px){
+    .split{
+        grid-template-columns:1fr;
+    }
+}
+
+.cursor{
+    width:20px;
+    height:20px;
+    border:1px solid var(--ink);
+    border-radius:50%;
+    position:fixed;
+    pointer-events:none;
+    transform:translate(-50%,-50%);
+    transition:0.05s;
+    z-index:9999;
+}
+
+.footer{
+    border-top:1px solid #ddd;
+    padding:40px 8vw;
+    font-size:12px;
+    color:var(--muted);
+}
+</style>
+</head>
+
+<body>
+
+<div class="cursor"></div>
+
+<section class="hero">
+<div class="tag">Signal Detected</div>
+<h1>Not hiring.<br>Filtering.</h1>
+<p>This is not a company page. This is a surface layer. Beneath it, work is already moving.</p>
+
+<div class="cta">
+<input type="email" placeholder="Enter signal">
+<button>Transmit</button>
+</div>
+</section>
+
+<div class="marquee">
+<span>EXECUTION ONLY — NO TALK — SYSTEM OVER PEOPLE — BUILD FAST — REMOVE FRICTION — REPEAT</span>
+</div>
+
+<section>
+<h2>What this is</h2>
+<p>A small system building visual output. Film, sequence, undefined forms. The structure adapts to the result.</p>
+</section>
+
+<section>
+<h2>What this is not</h2>
+<div class="grid">
+<div class="card">No meetings culture</div>
+<div class="card">No layered hierarchy</div>
+<div class="card">No passive roles</div>
+<div class="card">No waiting</div>
+</div>
+</section>
+
+<section class="split">
+<div>
+<h2>Philosophy</h2>
+<p>Clarity over scale. Speed over comfort. Output over identity.</p>
+</div>
+<div>
+<p>Most systems collapse under discussion. This one removes it. Work appears, is executed, and disappears into result.</p>
+</div>
+</section>
+
+<section>
+<h2>Vision fragments</h2>
+<div class="grid">
+<div class="card">Short-form dominance</div>
+<div class="card">Non-linear narratives</div>
+<div class="card">AI-assisted production</div>
+<div class="card">Invisible infrastructure</div>
+</div>
+</section>
+
+<section>
+<h2>Opportunity</h2>
+<p>Access to raw execution. No gatekeeping. No titles. Contribution defines position.</p>
+</section>
+
+<section class="split">
+<div>
+<h2>Roles</h2>
+</div>
+<div class="grid">
+<div class="card">Thinkers</div>
+<div class="card">Editors</div>
+<div class="card">Builders</div>
+<div class="card">Operators</div>
+</div>
+</section>
+
+<section>
+<h2>If this feels obvious</h2>
+<p>You are late. If this feels uncomfortable, proceed.</p>
+</section>
+
+<section>
+<h2>Process</h2>
+<div class="grid">
+<div class="card">Input appears</div>
+<div class="card">Execution begins immediately</div>
+<div class="card">Iteration is constant</div>
+<div class="card">Output ships</div>
+</div>
+</section>
+
+<section>
+<h2>System</h2>
+<p>Minimal communication. Maximum throughput. Tools adapt. Humans align.</p>
+</section>
+
+<section>
+<h2>Timeline</h2>
+<p>No roadmap exposed. Movement is continuous.</p>
+</section>
+
+<section>
+<h2>FAQ</h2>
+<div class="grid">
+<div class="card">Where is the team?<br>Distributed.</div>
+<div class="card">How big?<br>Small by design.</div>
+<div class="card">Compensation?<br>Aligned to output.</div>
+</div>
+</section>
+
+<section>
+<h2>Final Entry</h2>
+<p>If you need validation, do not submit.</p>
+
+<div class="cta">
+<input type="email" placeholder="Enter contact">
+<button>Send</button>
+</div>
+</section>
+
+<div class="footer">
+Signal Layer — No public identity
+</div>
+
+<script>
+const cursor = document.querySelector('.cursor');
+
+document.addEventListener('mousemove', e=>{
+    cursor.style.top = e.clientY + 'px';
+    cursor.style.left = e.clientX + 'px';
+});
+
+const cards = document.querySelectorAll('.card');
+
+cards.forEach(card=>{
+    card.addEventListener('mouseenter', ()=>{
+        cursor.style.transform = 'translate(-50%,-50%) scale(2)';
+    });
+    card.addEventListener('mouseleave', ()=>{
+        cursor.style.transform = 'translate(-50%,-50%) scale(1)';
+    });
+});
+
+const observer = new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+        if(entry.isIntersecting){
+            entry.target.style.transform = "translateY(0)";
+            entry.target.style.opacity = "1";
+        }
+    });
+},{threshold:0.1});
+
+document.querySelectorAll('section').forEach(sec=>{
+    sec.style.transform = "translateY(40px)";
+    sec.style.opacity = "0";
+    sec.style.transition = "all 1s ease";
+    observer.observe(sec);
+});
+</script>
+
+</body>
+</html>
